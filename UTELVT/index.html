@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>UTELVT</title>
+  <!-- Iconos de redes sociales -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Josefin Sans', sans-serif;
+      background-color: white;
+    }
+
+    /* Encabezado */
+    header {
+      background-color: rgb(11, 124, 11);
+      color: white;
+      text-align: center;
+    font-family: 'Playfair Display', serif;
+      padding: 20px 10px;
+    }
+    header img {
+      width: 150px;
+      border-radius: 50%;
+      height: auto;
+    }
+    header h1 {
+      margin: 10px 0 0 0;
+      font-size: 30px;
+    }
+
+    /* Franja verde y roja */
+    .franja {
+      height: 10px;
+      background: linear-gradient(to right, rgb(90, 221, 90) 50%, rgb(231, 49, 49) 50%);
+    }
+
+    /* Contenido principal */
+    main {
+      padding: 30px;
+      text-align: center;
+    }
+    main img {
+      width: 70%;
+      max-width: 800px;
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      margin-bottom: 30px;
+    }
+
+    /* Misión y Visión */
+    .mision-vision {
+      display: flex;
+      justify-content: space-around;
+      flex-wrap: wrap;
+      margin: 40px 0;
+      text-align: left;
+    }
+    .caja {
+      width: 45%;
+      min-width: 280px;
+      background-color: #f5f5f5;
+      padding: 20px;
+      margin: 10px;
+      border-radius: 10px;
+      box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+      font-size: 20px;
+    }
+    .caja h2 {
+      color: green;
+      margin-top: 0;
+    }
+
+    /* Pie de página */
+    footer {
+      background-color: #f5f5f5;
+      padding: 20px;
+      text-align: center;
+      border-top: 4px solid green;
+      font-size: 16px;
+
+    }
+
+    .social {
+      margin: 10px 0;
+    }
+    .social a {
+      margin: 0 15px;
+      font-size: 24px;
+      color: #333;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    .social a:hover {
+      color: green;
+    }
+
+    .mapa {
+      margin-top: 20px;
+    }
+    iframe {
+      width: 100%;
+      height: 300px;
+      border: none;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Encabezado -->
+   <div style="text-align:center;">
+   <img src="CABECERA-SANTO-DOMINGO-1.png" alt="Logo UTELVT" width="1000px" border-radius="50%" height= auto> <!-- Cambia logo.png por tu logo -->
+   </div>
+
+  <header>
+    
+    <h1>Universidad Técnica Luis Vargas Torres de Esmeraldas </h1>
+      <h1>   Sede Santo Domingo de los Tsáchilas</h1>
+  </header>
+
+  <!-- Franja verde y roja -->
+  <div class="franja"></div>
+
+  <!-- Contenido principal -->
+  <main>
+    <img src="img gr ed.jpg" alt="Foto grupal UTELVT"> <!-- Cambia la ruta -->
+
+    <!-- Misión y Visión -->
+    <div class="mision-vision">
+      <div class="caja">
+        <h2>Misión</h2>
+        <p>
+          Formacion integral de profesionales críticos, propositivos y humanistas, mediante un proceso educativo actual, articulado entre la docencia, la
+investigacion y la vinculacion con la sociedad, para el desarrollo sostenible de la sociedad, basados en la construccion adecuada de la cultura
+universal y ancestral ecuatoriana, la ciencia y la tecnología.
+        </p>
+      </div>
+      <div class="caja">
+        <h2>Visión</h2>
+        <p>
+          Ser un referente a nivel nacional e internacional de excelencia academica, científica, tecnologica y cultural, que incide positivamente en el
+desarrollo equitativo e integral de la sociedad.
+        </p>
+      </div>
+    </div>
+  </main>
+
+  <!-- Pie de página -->
+  <footer>
+    <div class="social">
+      <p>Síguenos en redes sociales:</p>
+      <a href="https://www.facebook.com/utelvtsd"><i class="fab fa-facebook"></i></a>
+      <a href="https://x.com/UTELVT_2017"><i class="fab fa-twitter"></i></a>
+      <a href="https://www.youtube.com/channel/UCNmLZkqeKySH3BDuyAS0oYg"><i class="fab fa-youtube"></i></a>
+      
+    </div>
+
+    <div class="mapa">
+      <p>Encuéntranos aquí:</p>
+      <!-- Reemplaza el src por el mapa real de Google Maps -->
+      <iframe 
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1410.6137210185227!2d-79.40668033252037!3d-0.01855752091920252!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x902aaa90de3492cd%3A0x8b89921dcf36a3ff!2sUniversidad%20%22Luis%20Vargas%20Torres%22%20Ext.%20La%20Concordia!5e0!3m2!1ses!2sec!4v1759396216340!5m2!1ses!2sec" 
+        allowfullscreen="" 
+        loading="lazy">
+      </iframe>
+    </div>
+  </footer>
+</body>
+</html>
